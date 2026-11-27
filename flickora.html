@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flickora - Movie Discovery</title>
+
+    <link rel="stylesheet" href="flickora.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <h2>Flickora</h2>
+
+        <div>
+            <button onclick="showPage('home')">Home</button>
+            <button onclick="showPage('trending')">Trending</button>
+            <button onclick="showPage('watchlist')">Watchlist</button>
+        </div>
+    </nav>
+
+
+    <!-- PAGE 1: HOME / MOVIE SEARCH -->
+    <section id="home" class="page">
+
+        <header>
+            <h1>Discover Movies</h1>
+            <p>Every movie has a story. Find yours.</p>
+        </header>
+
+        <div class="search-section">
+            <input
+                type="text"
+                id="movieSearch"
+                placeholder="Search for a movie..."
+            >
+
+            <button onclick="searchMovies()">Search</button>
+        </div>
+
+        <div id="movieResults" class="movie-container"></div>
+
+    </section>
+
+
+    <!-- PAGE 2: TRENDING MOVIES -->
+    <section id="trending" class="page" style="display:none;">
+
+        <header>
+            <h1>Trending Movies</h1>
+            <p>Popular picks worth watching.</p>
+        </header>
+
+        <div id="trendingMovies" class="movie-container"></div>
+
+    </section>
+
+
+    <!-- PAGE 3: MOVIE DETAILS -->
+    <section id="details" class="page" style="display:none;">
+
+        <button onclick="showPage('home')">
+            ← Back to Search
+        </button>
+
+        <div id="movieDetails" class="movie-details"></div>
+
+    </section>
+
+
+    <!-- PAGE 4: WATCHLIST -->
+    <section id="watchlist" class="page" style="display:none;">
+
+        <header>
+            <h1>My Watchlist</h1>
+            <p>Your next movie night starts here.</p>
+        </header>
+
+        <div id="watchlistMovies" class="movie-container"></div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>Flickora</h2>
+        <p>Every movie has a story. Find yours.</p>
+        <p>Discover. Explore. Watch.</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT FILE -->
+    <script src="flickora.js"></script>
+
+</body>
+</html>
